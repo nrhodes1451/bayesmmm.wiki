@@ -18,8 +18,7 @@ devtools::install_git(paste0("https://",auth_user,"@bitbucket.org/",repo,".git")
 
 ## Example
 
-```
-#!r
+```r
 library(tidyverse)
 library(rbayes)
 

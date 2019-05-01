@@ -1,20 +1,6 @@
-# rbayes
+# bayesmmm
 
 Pooled MMM using RStan.
-
-Disclaimer - this package is still in development. Features will be improved and bugs fixed in due course. If you want to get involved, please let [me](mailto:nick.rhodes@annalect.com) know!
-
-## Installation
-
-To install the rbayes package:
-```r
-auth_user="username"
-password="password"
-repo = "nrhodes1451/bayesmmm"
-
-devtools::install_git(paste0("https://",auth_user,"@bitbucket.org/",repo,".git"),
-            credentials = git2r::cred_user_pass(auth_user, password))
-```
 
 ## Example
 

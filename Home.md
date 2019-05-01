@@ -8,7 +8,7 @@ Pooled MMM using RStan.
 library(tidyverse)
 library(rbayes)
 
-model_data <- rbayes::demo_dataset
+model_data <- bayesmmm::demo_dataset
 
 y <- "Sales"
 variables <- c("Media",
@@ -16,7 +16,7 @@ variables <- c("Media",
                "CCI",
                "Competitor") %>% variable_grid
 
-model <- rbayes::bayesmodel(model_data,
+model <- bayesmmm::bayesmodel(model_data,
                             y,
                             variables)
 
@@ -42,7 +42,7 @@ variables <- c("Media",
                "Competitor") %>% variable_grid
 variables$transformation[1] <- "media"
 
-model <- rbayes::bayesmodel(model_data,
+model <- bayesmmm::bayesmodel(model_data,
                             y,
                             variables)
 

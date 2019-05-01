@@ -7,8 +7,7 @@ Disclaimer - this package is still in development. Features will be improved and
 ## Installation
 
 To install the rbayes package:
-```
-#!r
+```r
 auth_user="username"
 password="password"
 repo = "nick-annalect/rbayes"
@@ -51,8 +50,7 @@ model %>% trace_plot("Seasonality")
 
 ## Media transformations
 
-```
-#!r
+```r
 variables <- c("Media",
                "Seasonality",
                "CCI",

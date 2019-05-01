@@ -10,7 +10,7 @@ To install the rbayes package:
 ```r
 auth_user="username"
 password="password"
-repo = "nick-annalect/rbayes"
+repo = "nrhodes1451/bayesmmm"
 
 devtools::install_git(paste0("https://",auth_user,"@bitbucket.org/",repo,".git"),
             credentials = git2r::cred_user_pass(auth_user, password))
